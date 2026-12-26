@@ -1,0 +1,130 @@
+{% extends "base.html" %}
+
+{% block title %}{{ item.titulo_seo }}{% endblock %}
+{% block description %}{{ item.meta_desc }}{% endblock %}
+{% block canonical %}{{ base_url }}/{{ item.slug }}/{% endblock %}
+{% block og_url %}{{ base_url }}/{{ item.slug }}/{% endblock %}
+{% block og_title %}{{ item.titulo_seo }}{% endblock %}
+{% block og_desc %}{{ item.meta_desc }}{% endblock %}
+
+{% block schema %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {% for faq in item.faqs %}
+    {
+      "@type": "Question",
+      "name": {{ faq.pregunta | tojson }},
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": {{ faq.respuesta | tojson }}
+      }
+    }{% if not loop.last %},{% endif %}
+    {% endfor %}
+  ]
+}
+</script>
+{% endblock %}
+
+{% block content %}
+<nav class="breadcrumbs" aria-label="Ruta">
+  <a href="/">Precio luz hoy</a> <span>/</span> <span>{{ item.nombre }}</span>
+</nav>
+
+<section class="live-ticker compact">
+  <div class="ticker-main">
+    <span class="ticker-eyebrow">Calculadora conectada al PVPC · {{ pvpc.fecha_bonita }}</span>
+    <h1>{{ item.h1 }}</h1>
+    <p class="ticker-sub">{{ item.subtitulo }}</p>
+  </div>
+</section>
+
+<section class="calc-split">
+  <form id="appliance-calc" class="panel form-panel">
+    <h2>Configura tu {{ item.nombre | lower }}</h2>
+
+    <div class="field">
+      <label for="preset-select">Tipo o programa habitual</label>
+      <select id="preset-select">
+        {% for m in item.modos %}
+        <option value="{{ m.watts }}" {% if m.watts == item.watts_defecto %}selected{% endif %}>{{ m.label }}</option>
+        {% endfor %}
+      </select>
+    </div>
+
+    <div class="field-row">
+      <div class="field">
+        <label for="watts-input">Potencia real (Vatios / W)</label>
+        <input type="number" id="watts-input" min="10" max="15000" step="10" value="{{ item.watts_defecto }}">
+      </div>
+      <div class="field">
+        <label for="hours-input">Horas de uso al día</label>
+        <input type="number" id="hours-input" min="0.25" max="24" step="0.25" value="{{ item.horas_defecto }}">
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="days-input">Días de uso al mes</label>
+      <input type="number" id="days-input" min="1" max="31" step="1" value="30">
+    </div>
+  </form>
+
+  <aside class="panel result-panel" aria-live="polite">
+    <span class="kpi-tag">Coste estimado hoy</span>
+    <div class="compare-grid">
+      <div class="compare-box box-now">
+        <span>Usándolo ahora (<strong id="calc-now-hour">--h</strong>)</span>
+        <p class="compare-price mono" id="cost-now">0,00 €</p>
+      </div>
+      <div class="compare-box box-best">
+        <span>En hora más barata ({{ pvpc.min.etiqueta }})</span>
+        <p class="compare-price mono" id="cost-min">0,00 €</p>
+      </div>
+      <div class="compare-box box-worst">
+        <span>En hora más cara ({{ pvpc.max.etiqueta }})</span>
+        <p class="compare-price mono" id="cost-max">0,00 €</p>
+      </div>
+    </div>
+
+    <div class="summary-rows">
+      <div><span>Consumo por jornada</span><strong class="mono" id="kwh-day">0,00 kWh</strong></div>
+      <div><span>Gasto mensual estimado (precio medio)</span><strong class="mono" id="cost-month">0,00 €/mes</strong></div>
+      <div class="saving-row"><span>Ahorro mensual eligiendo hora barata vs. cara</span><strong class="mono" id="saving-month">0,00 €/mes</strong></div>
+    </div>
+  </aside>
+</section>
+
+<section class="panel tip-panel">
+  <h2>Consejo práctico de ahorro</h2>
+  <p>{{ item.consejo }}</p>
+</section>
+
+<section class="panel">
+  <h2>Preguntas frecuentes</h2>
+  <div class="faq-list">
+    {% for faq in item.faqs %}
+    <details {% if loop.first %}open{% endif %}>
+      <summary>{{ faq.pregunta }}</summary>
+      <p>{{ faq.respuesta }}</p>
+    </details>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="panel">
+  <h2>Otras calculadoras de consumo eléctrico</h2>
+  <div class="appliance-grid">
+    {% for otro in electrodomesticos %}
+      {% if otro.slug != item.slug %}
+      <a href="/{{ otro.slug }}/" class="appliance-card">
+        <span class="appliance-power mono">{{ otro.watts_defecto }} W típicos</span>
+        <h3>{{ otro.nombre }}</h3>
+        <p>Calcular gasto hoy →</p>
+      </a>
+      {% endif %}
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

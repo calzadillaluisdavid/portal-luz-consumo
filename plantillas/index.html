@@ -1,0 +1,122 @@
+{% extends "base.html" %}
+
+{% block title %}Precio de la Luz Hoy ({{ pvpc.fecha_bonita }}) · Tarifa PVPC por Horas{% endblock %}
+{% block description %}Precio de la luz hoy {{ pvpc.fecha_bonita }} en España: hora más barata ({{ "%.4f"|format(pvpc.min.precio) }} €/kWh a las {{ pvpc.min.tramo }}), precio medio y calculadoras de consumo.{% endblock %}
+{% block canonical %}{{ base_url }}/{% endblock %}
+{% block og_url %}{{ base_url }}/{% endblock %}
+
+{% block content %}
+<!-- MARCADOR ELÉCTRICO EN VIVO (CONTRASTE GRAFITO) -->
+<section class="live-ticker" aria-label="Precio actual de la electricidad">
+  <div class="ticker-main">
+    <div class="ticker-eyebrow">
+      <span class="pulse-dot" aria-hidden="true"></span>
+      <span>Tarifa PVPC 2.0TD · {{ pvpc.fecha_bonita }}</span>
+    </div>
+    <h1>Precio de la luz hoy por horas</h1>
+    <p class="ticker-sub">
+      Consulta el semáforo de horas baratas y calcula en euros cuánto cuesta encender tus electrodomésticos ahora mismo.
+    </p>
+  </div>
+
+  <div class="ticker-now" id="live-now-box">
+    <span class="now-label">Ahora (<span id="now-tramo">--:--</span>)</span>
+    <p class="now-price mono" id="now-price">{{ "%.4f"|format(pvpc.media) }} <small>€/kWh</small></p>
+    <span class="status-pill" id="now-badge">Calculando hora...</span>
+  </div>
+</section>
+
+<!-- 3 TARJETAS KPI DEL DÍA -->
+<section class="kpi-strip" aria-label="Resumen del día">
+  <article class="kpi-card kpi-barata">
+    <span class="kpi-tag">Hora más barata</span>
+    <p class="kpi-value mono">{{ "%.4f"|format(pvpc.min.precio) }} €/kWh</p>
+    <p class="kpi-detail">{{ pvpc.min.tramo }}</p>
+  </article>
+
+  <article class="kpi-card kpi-media">
+    <span class="kpi-tag">Precio medio hoy</span>
+    <p class="kpi-value mono">{{ "%.4f"|format(pvpc.media) }} €/kWh</p>
+    <p class="kpi-detail">Promedio de las 24 horas</p>
+  </article>
+
+  <article class="kpi-card kpi-cara">
+    <span class="kpi-tag">Hora más cara</span>
+    <p class="kpi-value mono">{{ "%.4f"|format(pvpc.max.precio) }} €/kWh</p>
+    <p class="kpi-detail">{{ pvpc.max.tramo }}</p>
+  </article>
+</section>
+
+<!-- GRÁFICA INTERACTIVA DE 24 BARRAS (CSS PURO) -->
+<section class="panel" aria-labelledby="chart-title">
+  <div class="panel-head">
+    <div>
+      <h2 id="chart-title">Evolución horaria del kWh hoy</h2>
+      <p class="panel-sub">Pasa el ratón o pulsa cualquier barra para ver el precio exacto.</p>
+    </div>
+    <div class="legend">
+      <span class="leg leg-barata">Barata</span>
+      <span class="leg leg-media">Media</span>
+      <span class="leg leg-cara">Cara</span>
+    </div>
+  </div>
+
+  <div class="bar-chart" role="list" aria-label="Gráfica de precios por hora">
+    {% for h in pvpc.horas %}
+    <div class="bar-col" data-hour="{{ h.hora }}" role="listitem" title="{{ h.tramo }}: {{ '%.4f'|format(h.precio) }} €/kWh">
+      <span class="bar-tooltip mono">{{ "%.3f"|format(h.precio) }}€</span>
+      <div class="bar-track">
+        <div class="bar-fill bar-{{ h.nivel }}" style="height: {{ h.pct }}%;"></div>
+      </div>
+      <span class="bar-label mono">{{ h.etiqueta }}</span>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<!-- CALCULADORAS DE CONSUMO REAL -->
+<section class="panel" aria-labelledby="calc-hub-title">
+  <div class="panel-head">
+    <div>
+      <h2 id="calc-hub-title">¿Cuánto cuesta hoy poner tus electrodomésticos?</h2>
+      <p class="panel-sub">Calculadoras conectadas automáticamente al precio PVPC de hoy.</p>
+    </div>
+  </div>
+  <div class="appliance-grid">
+    {% for e in electrodomesticos %}
+    <a href="/{{ e.slug }}/" class="appliance-card">
+      <span class="appliance-power mono">{{ e.watts_defecto }} W típicos</span>
+      <h3>{{ e.nombre }}</h3>
+      <p>Ver coste hoy en hora barata vs. hora punta →</p>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+
+<!-- TABLA COMPLETA HORA A HORA -->
+<section class="panel" aria-labelledby="table-title">
+  <div class="panel-head">
+    <h2 id="table-title">Tabla completa de precios ({{ pvpc.fecha_bonita }})</h2>
+  </div>
+  <div class="table-wrap">
+    <table class="price-table">
+      <thead>
+        <tr>
+          <th>Franja horaria</th>
+          <th>Precio (€/kWh)</th>
+          <th>Tramo</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for h in pvpc.horas %}
+        <tr data-row-hour="{{ h.hora }}">
+          <td class="mono">{{ h.tramo }}</td>
+          <td class="mono strong">{{ "%.4f"|format(h.precio) }} €/kWh</td>
+          <td><span class="chip chip-{{ h.nivel }}">{{ h.nivel_texto }}</span></td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+{% endblock %}

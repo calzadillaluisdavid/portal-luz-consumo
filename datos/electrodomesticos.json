@@ -1,0 +1,110 @@
+[
+  {
+    "slug": "cuanto-gasta-aire-acondicionado",
+    "nombre": "Aire acondicionado split",
+    "titulo_seo": "¿Cuánto gasta un aire acondicionado hoy? Calculadora con precio PVPC",
+    "meta_desc": "Calcula cuánto cuesta poner el aire acondicionado hoy en España con el precio real de la luz por horas (PVPC). Compara frigorías, horas y ahorro en hora valle.",
+    "h1": "¿Cuánto gasta un aire acondicionado hoy?",
+    "subtitulo": "Calcula el coste real en euros de tu equipo split según su potencia eléctrica y descubre cuánto ahorras poniéndolo en las horas más baratas de hoy.",
+    "watts_defecto": 1100,
+    "horas_defecto": 4,
+    "modos": [
+      { "label": "Split 2.500 frig. Inverter (~850 W)", "watts": 850 },
+      { "label": "Split 3.000 frig. estándar (~1.100 W)", "watts": 1100 },
+      { "label": "Split salón 4.500 frig. (~1.600 W)", "watts": 1600 },
+      { "label": "Aire portátil (~1.200 W)", "watts": 1200 }
+    ],
+    "consejo": "Ajustar el termostato a 25–26 °C en verano (o 20–21 °C en modo bomba de calor) reduce el consumo del compresor Inverter hasta un 30% frente a temperaturas extremas. Limpiar los filtros cada mes evita que el equipo trabaje forzado.",
+    "faqs": [
+      {
+        "pregunta": "¿Cuántos kWh consume un aire acondicionado de 3.000 frigorías?",
+        "respuesta": "Un equipo de 3.000 frigorías (unos 3,5 kW térmicos) tiene un consumo eléctrico real de entre 0,9 y 1,2 kW por hora a máxima potencia, y baja a unos 0,4–0,6 kW/h una vez que la habitación alcanza la temperatura gracias a la tecnología Inverter."
+      },
+      {
+        "pregunta": "¿Gasta mucho el modo calefacción (bomba de calor) de un split?",
+        "respuesta": "No. Una bomba de calor es entre 3 y 4 veces más eficiente que un radiador eléctrico convencional porque traslada calor en lugar de generarlo por resistencia."
+      }
+    ]
+  },
+  {
+    "slug": "cuanto-gasta-lavadora",
+    "nombre": "Lavadora",
+    "titulo_seo": "¿Cuánto cuesta poner la lavadora hoy? Precio real por horas (PVPC)",
+    "meta_desc": "Descubre cuánto cuesta un ciclo de lavadora hoy según el precio de la luz hora a hora y a qué hora ponerla para pagar menos en tu factura.",
+    "h1": "¿Cuánto cuesta poner la lavadora hoy?",
+    "subtitulo": "Calcula el gasto exacto de cada lavado según la temperatura del programa y compara la diferencia entre ponerla ahora o en la hora más barata del día.",
+    "watts_defecto": 1200,
+    "horas_defecto": 1.5,
+    "modos": [
+      { "label": "Programa en frío / 20 °C (~400 W medios)", "watts": 400 },
+      { "label": "Programa Eco 40 °C (~900 W medios)", "watts": 900 },
+      { "label": "Programa algodón 40-60 °C (~1.200 W)", "watts": 1200 },
+      { "label": "Lavado intensivo 90 °C (~1.800 W)", "watts": 1800 }
+    ],
+    "consejo": "Más del 80% de la electricidad que consume una lavadora se destina a calentar el agua. Lavar a 30 °C o en frío con detergente líquido ahorra más que cambiar de tramo horario, y si combinas ambas cosas el coste baja a unos pocos céntimos.",
+    "faqs": [
+      {
+        "pregunta": "¿Cuál es la mejor hora para poner la lavadora?",
+        "respuesta": "Con tarifa regulada PVPC, las horas más baratas suelen concentrarse durante los fines de semana y, entre semana, de madrugada o en las horas centrales de sol (13:00 a 17:00) cuando hay alta producción solar."
+      },
+      {
+        "pregunta": "¿Gasta menos el programa Eco aunque dure más tiempo?",
+        "respuesta": "Sí. Aunque el ciclo dura más horas, trabaja a menor temperatura y con pausas de remojo, por lo que consume menos kWh totales que un programa rápido en caliente."
+      }
+    ]
+  },
+  {
+    "slug": "cuanto-gasta-termo-electrico",
+    "nombre": "Termo eléctrico",
+    "titulo_seo": "¿Cuánto gasta un termo eléctrico hoy? Calculadora con precio PVPC",
+    "meta_desc": "Calcula el consumo diario y mensual de tu termo eléctrico de 50, 80 o 100 litros con el precio de la luz de hoy en España.",
+    "h1": "¿Cuánto gasta un termo eléctrico hoy?",
+    "subtitulo": "Estima el coste diario y mensual de calentar agua según la capacidad de tu termo eléctrico y comprueba el ahorro usando un temporizador en horas valle.",
+    "watts_defecto": 1500,
+    "horas_defecto": 2.5,
+    "modos": [
+      { "label": "Termo 50 litros (~1.200 W)", "watts": 1200 },
+      { "label": "Termo 80 litros (~1.500 W)", "watts": 1500 },
+      { "label": "Termo 100 litros (~1.800 W)", "watts": 1800 },
+      { "label": "Termo 150 litros (~2.000 W)", "watts": 2000 }
+    ],
+    "consejo": "Un enchufe temporizador (cuesta unos 10 €) programado para encender el termo únicamente 2–3 horas durante la franja más barata del día evita recalentamientos innecesarios en horas punta y puede reducir su factura entre un 20% y un 35%.",
+    "faqs": [
+      {
+        "pregunta": "¿Es mejor apagar el termo eléctrico o dejarlo siempre encendido?",
+        "respuesta": "Si hay varias duchas al día en distintos horarios, mantenerlo a unos 55–60 °C suele ser cómodo; pero si solo usas agua caliente a una hora fija, programarlo con temporizador en horas baratas ahorra energía al reducir pérdidas térmicas."
+      },
+      {
+        "pregunta": "¿A qué temperatura conviene poner el termo eléctrico?",
+        "respuesta": "Alrededor de 55–60 °C: es suficiente para evitar la proliferación de legionela y evita gastar electricidad extra mezclando luego demasiada agua fría."
+      }
+    ]
+  },
+  {
+    "slug": "cuanto-gasta-radiador-electrico",
+    "nombre": "Radiador o estufa eléctrica",
+    "titulo_seo": "¿Cuánto gasta un radiador eléctrico hoy? Calculadora con tarifa PVPC",
+    "meta_desc": "Calcula cuánto cuesta encender un radiador de aceite, calefactor o brasero eléctrico hoy en España según el precio real de la luz por horas.",
+    "h1": "¿Cuánto gasta un radiador eléctrico hoy?",
+    "subtitulo": "Mide el coste real por hora y al mes de radiadores de aceite, calefactores de baño, emisores térmicos o estufas de resistencia con la tarifa PVPC de hoy.",
+    "watts_defecto": 1500,
+    "horas_defecto": 4,
+    "modos": [
+      { "label": "Emisor térmico bajo consumo (~1.000 W)", "watts": 1000 },
+      { "label": "Radiador de aceite medio (~1.500 W)", "watts": 1500 },
+      { "label": "Calefactor de aire / estufa (~2.000 W)", "watts": 2000 },
+      { "label": "Brasero eléctrico potencia baja (~600 W)", "watts": 600 }
+    ],
+    "consejo": "Todos los calefactores por efecto Joule (radiador de aceite, convector, emisor térmico o estufa) tienen exactamente la misma eficiencia eléctrica: 1 kWh consumido produce 1 kWh de calor. La clave para ahorrar está en el termostato, el aislamiento y evitar las horas punta.",
+    "faqs": [
+      {
+        "pregunta": "¿Existen realmente los radiadores eléctricos de bajo consumo?",
+        "respuesta": "Todos los aparatos de resistencia consumen lo mismo para generar la misma cantidad de calor. Se llaman de 'bajo consumo' los que tienen menor potencia nominal o mejor inercia térmica y termostato digital para no pasarse de temperatura."
+      },
+      {
+        "pregunta": "¿Cuánto cuesta tener un radiador de 2.000 W encendido 3 horas?",
+        "respuesta": "Consume 6 kWh (2 kW × 3 horas). Multiplica esos 6 kWh por el precio del kWh en la hora que lo uses: entre la hora más barata y la más cara del día el coste puede llegar a duplicarse."
+      }
+    ]
+  }
+]
