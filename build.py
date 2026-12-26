@@ -6,7 +6,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 from jinja2 import Environment, FileSystemLoader
 
-BASE_URL = "https://luz.luiscalzadilla.com"
+BASE_URL = "https://luz.utilhoy.com.es"
 TZ_MADRID = ZoneInfo("Europe/Madrid")
 
 ROOT_DIR = Path(__file__).parent

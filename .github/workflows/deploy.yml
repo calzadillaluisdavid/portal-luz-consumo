@@ -1,4 +1,4 @@
-name: Actualizar PVPC y desplegar luz.luiscalzadilla.com
+name: Actualizar PVPC y desplegar luz.utilhoy.com.es
 
 on:
   push:
@@ -40,4 +40,4 @@ jobs:
           rsync -avz --delete \
             --chmod=D755,F644 \
             -e "ssh -i ~/.ssh/deploy_key" \
-            dist/ ${{ secrets.VPS_USER }}@${{ secrets.VPS_HOST }}:/var/www/luz.luiscalzadilla.com/
+            dist/ ${{ secrets.VPS_USER }}@${{ secrets.VPS_HOST }}:/var/www/luz.utilhoy.com.es/
