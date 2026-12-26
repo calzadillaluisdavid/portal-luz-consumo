@@ -1,59 +1,85 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{% block title %}Precio de la Luz Hoy (PVPC) y Consumo Real{% endblock %}</title>
-  <meta name="description" content="{% block description %}Consulta el precio de la luz hoy hora a hora (tarifa PVPC España), horas más baratas y cuánto gastan tus electrodomésticos.{% endblock %}">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="{% block canonical %}{{ base_url }}/{% endblock %}">
-  <meta name="theme-color" content="#F4F3EE">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      {% block title %}Precio de la Luz Hoy (PVPC) y Consumo Real{% endblock %}
+    </title>
+    <meta
+      name="description"
+      content="{% block description %}Consulta el precio de la luz hoy hora a hora (tarifa PVPC España), horas más baratas y cuánto gastan tus electrodomésticos.{% endblock %}"
+    />
+    <meta name="robots" content="index, follow" />
+    <link
+      rel="canonical"
+      href="{% block canonical %}{{ base_url }}/{% endblock %}"
+    />
+    <meta name="theme-color" content="#F4F3EE" />
 
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="es_ES">
-  <meta property="og:url" content="{% block og_url %}{{ base_url }}/{% endblock %}">
-  <meta property="og:title" content="{% block og_title %}Precio de la Luz Hoy (PVPC) España{% endblock %}">
-  <meta property="og:description" content="{% block og_desc %}Semáforo horario de la tarifa PVPC y calculadoras de consumo eléctrico en euros.{% endblock %}">
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta
+      property="og:url"
+      content="{% block og_url %}{{ base_url }}/{% endblock %}"
+    />
+    <meta
+      property="og:title"
+      content="{% block og_title %}Precio de la Luz Hoy (PVPC) España{% endblock %}"
+    />
+    <meta
+      property="og:description"
+      content="{% block og_desc %}Semáforo horario de la tarifa PVPC y calculadoras de consumo eléctrico en euros.{% endblock %}"
+    />
 
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141615'/%3E%3Cpath d='M36 10L16 36h14l-2 18 20-26H34l2-18z' fill='%23F59E0B'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="/static/styles.css">
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141615'/%3E%3Cpath d='M36 10L16 36h14l-2 18 20-26H34l2-18z' fill='%23F59E0B'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="/static/styles.css" />
 
-  {% block schema %}{% endblock %}
-</head>
-<body>
-  <header class="site-header">
-    <div class="header-inner">
-      <a href="/" class="logo">
-        <span class="logo-bolt" aria-hidden="true">⚡</span>
-        <span class="logo-text">Luz<strong>Hoy</strong></span>
-      </a>
-      <nav class="main-nav" aria-label="Navegación principal">
-        <a href="/">Precio hoy</a>
-        <a href="/cuanto-gasta-aire-acondicionado/">Aire</a>
-        <a href="/cuanto-gasta-lavadora/">Lavadora</a>
-        <a href="/cuanto-gasta-termo-electrico/">Termo</a>
-        <a href="/cuanto-gasta-radiador-electrico/">Radiador</a>
-      </nav>
-    </div>
-  </header>
+    {% block schema %}{% endblock %}
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="/" class="logo">
+          <span class="logo-bolt" aria-hidden="true">⚡</span>
+          <span class="logo-text">Luz<strong>Hoy</strong></span>
+        </a>
+        <nav class="main-nav" aria-label="Navegación principal">
+          <a href="/">Precio hoy</a>
+          <a href="/cuanto-gasta-aire-acondicionado/">Aire</a>
+          <a href="/cuanto-gasta-lavadora/">Lavadora</a>
+          <a href="/cuanto-gasta-termo-electrico/">Termo</a>
+          <a href="/cuanto-gasta-radiador-electrico/">Radiador</a>
+        </nav>
+      </div>
+    </header>
 
-  <main class="page-wrap">
-    {% block content %}{% endblock %}
-  </main>
+    <main class="page-wrap">{% block content %}{% endblock %}</main>
 
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <p>
-        Datos de tarifa regulada PVPC 2.0TD obtenidos de Red Eléctrica de España (REE). Actualizado: <strong>{{ pvpc.actualizado }}</strong> (hora peninsular).
-      </p>
-      <p class="footer-links">
-        © {{ anio }} Proyecto de <a href="https://luiscalzadilla.com/">luiscalzadilla.com</a> ·
-        <a href="https://laboral.utilhoy.com.es/">Calculadoras Laborales</a>
-        <a href="https://utilhoy.com.es">utilhoy.com.es</a> · Herramientas gratuitas para trabajadores en España.
-      </p>
-    </div>
-  </footer>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p>
+          Datos de tarifa regulada PVPC 2.0TD obtenidos de Red Eléctrica de
+          España (REE). Actualizado:
+          <strong>{{ pvpc.actualizado }}</strong> (hora peninsular).
+        </p>
+        <p class="footer-links">
+          © {{ anio }} Proyecto de
+          <a href="https://luiscalzadilla.com/">luiscalzadilla.com</a> ·
+          <a href="https://laboral.utilhoy.com.es/">Calculadoras Laborales</a>
+          <a href="https://utilhoy.com.es">utilhoy.com.es</a> · Herramientas
+          gratuitas para trabajadores en España.
+          <a href="/aviso-legal/">Aviso Legal</a>
+          <a href="/privacidad/">Política de Privacidad</a>
+          <a href="/cookies/">Política de Cookies</a>
+        </p>
+      </div>
+    </footer>
 
-  <script src="/static/app.js" defer></script>
-</body>
+    <script src="/static/app.js" defer></script>
+  </body>
 </html>
