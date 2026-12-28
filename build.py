@@ -163,18 +163,22 @@ def build() -> None:
     tpl_elec = env.get_template("electrodomestico.html")
     urls_sitemap = [f"{BASE_URL}/"]
 
-    for item in electrodomesticos:
+    for idx, item in enumerate(electrodomesticos):
         out_dir = DIST_DIR / item["slug"]
         out_dir.mkdir(parents=True, exist_ok=True)
+        otros = electrodomesticos[idx + 1:] + electrodomesticos[:idx]
+        relacionados = otros[:4]
         html_page = tpl_elec.render(
             base_url=BASE_URL,
             item=item,
             pvpc=pvpc,
             electrodomesticos=electrodomesticos,
+            relacionados=relacionados,
             anio=hoy_madrid.year,
         )
         (out_dir / "index.html").write_text(html_page, encoding="utf-8")
         urls_sitemap.append(f"{BASE_URL}/{item['slug']}/")
+
 
     # 3. robots.txt
     robots = f"User-agent: *\nAllow: /\n\nSitemap: {BASE_URL}/sitemap.xml\n"

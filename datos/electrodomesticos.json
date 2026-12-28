@@ -106,5 +106,221 @@
         "respuesta": "Consume 6 kWh (2 kW × 3 horas). Multiplica esos 6 kWh por el precio del kWh en la hora que lo uses: entre la hora más barata y la más cara del día el coste puede llegar a duplicarse."
       }
     ]
+  },
+  {
+    "slug": "cuanto-gasta-freidora-aire",
+    "nombre": "Freidora de aire (Airfryer)",
+    "titulo_seo": "¿Cuánto gasta una freidora de aire (Airfryer) hoy? Precio PVPC",
+    "meta_desc": "Calcula cuánto cuesta usar tu freidora de aire hoy según el precio real de la luz en España y cuánto ahorras frente al horno convencional.",
+    "h1": "¿Cuánto gasta una freidora de aire hoy?",
+    "subtitulo": "Comprueba el coste en céntimos de cocinar con tu Airfryer (de 3,5 L a doble cesta) conectado a la tarifa PVPC de hoy.",
+    "watts_defecto": 1500,
+    "horas_defecto": 0.5,
+    "modos": [
+      { "label": "Airfryer compacta 3,5 L (~1.200 W)", "watts": 1200 },
+      { "label": "Airfryer estándar 5-6 L (~1.500 W)", "watts": 1500 },
+      { "label": "Airfryer XL 7-8 L (~1.800 W)", "watts": 1800 },
+      { "label": "Airfryer doble cesta (~2.400 W)", "watts": 2400 }
+    ],
+    "consejo": "Una freidora de aire ahorra entre un 45% y un 65% respecto al horno tradicional porque no necesita precalentar 60 litros de aire y cocina en la mitad de tiempo. Evita abrir la cesta constantemente para que no pierda calor.",
+    "faqs": [
+      {
+        "pregunta": "¿Cuánto cuesta poner la freidora de aire 20 minutos?",
+        "respuesta": "Una Airfryer de 1.500 W durante 20 minutos (0,33 h) consume como máximo 0,5 kWh (y algo menos al entrar el termostato), lo que suele suponer entre 4 y 10 céntimos según la hora del día."
+      },
+      {
+        "pregunta": "¿Consume realmente menos que un horno eléctrico?",
+        "respuesta": "Sí. Aunque su potencia nominal puede rondar los 1.500–1.800 W, al cocinar en un espacio pequeño sin precalentamiento largo gasta menos de la mitad de kWh que un horno convencional para la misma receta."
+      }
+    ]
+  },
+  {
+    "slug": "cuanto-gasta-horno-electrico",
+    "nombre": "Horno eléctrico",
+    "titulo_seo": "¿Cuánto gasta un horno eléctrico hoy? Calculadora con precio PVPC",
+    "meta_desc": "Calcula cuánto cuesta encender el horno eléctrico hoy en España según su potencia y tiempo de horneado, comparando hora barata y hora punta.",
+    "h1": "¿Cuánto gasta un horno eléctrico hoy?",
+    "subtitulo": "Calcula el gasto real de hornear, asar o hacer pirólisis hoy según el precio de la electricidad hora a hora.",
+    "watts_defecto": 2200,
+    "horas_defecto": 1,
+    "modos": [
+      { "label": "Horno con ventilador a 180 °C (~1.600 W medios)", "watts": 1600 },
+      { "label": "Horno estándar 200 °C (~2.200 W)", "watts": 2200 },
+      { "label": "Grill / máxima potencia (~2.800 W)", "watts": 2800 },
+      { "label": "Limpieza pirolítica (~3.200 W)", "watts": 3200 }
+    ],
+    "consejo": "Apaga el horno 5–10 minutos antes de terminar la receta para aprovechar el calor residual, evita abrir la puerta durante la cocción (pierde hasta un 20% del calor acumulado) y reserva siempre la pirólisis para la hora más barata del fin de semana.",
+    "faqs": [
+      {
+        "pregunta": "¿El horno consume su potencia máxima todo el tiempo?",
+        "respuesta": "No. Consume su pico máximo durante el precalentamiento (10–15 minutos); una vez alcanzada la temperatura, el termostato enciende y apaga la resistencia por ciclos, reduciendo el consumo medio."
+      },
+      {
+        "pregunta": "¿Cuánto cuesta hacer una pirólisis al horno?",
+        "respuesta": "Un ciclo pirolítico de 1,5 a 2 horas a casi 500 °C suele consumir entre 3 y 5 kWh, por lo que hacerlo en hora barata frente a hora punta puede ahorrarte la mitad del coste."
+      }
+    ]
+  },
+  {
+    "slug": "cuanto-gasta-lavavajillas",
+    "nombre": "Lavavajillas",
+    "titulo_seo": "¿Cuánto cuesta poner el lavavajillas hoy? Precio real PVPC",
+    "meta_desc": "Calcula cuánto gasta cada lavado de lavavajillas hoy (programa Eco, normal o intensivo) con el precio de la luz por horas en España.",
+    "h1": "¿Cuánto cuesta poner el lavavajillas hoy?",
+    "subtitulo": "Calcula el coste por ciclo y mensual de tu lavavajillas según el programa elegido y comprueba el ahorro usando el inicio diferido en hora valle.",
+    "watts_defecto": 900,
+    "horas_defecto": 1.5,
+    "modos": [
+      { "label": "Programa Eco 50 °C (~600 W medios en ciclo)", "watts": 600 },
+      { "label": "Programa normal / auto (~900 W medios)", "watts": 900 },
+      { "label": "Programa rápido caliente (~1.200 W medios)", "watts": 1200 },
+      { "label": "Intensivo ollas 70 °C (~1.500 W medios)", "watts": 1500 }
+    ],
+    "consejo": "Un lavavajillas moderno en programa Eco consume alrededor de 0,8–1 kWh y apenas 10 litros de agua, mucho menos que fregar a mano con agua caliente de termo eléctrico. Usa el botón de inicio diferido para lanzarlo en la hora más barata.",
+    "faqs": [
+      {
+        "pregunta": "¿Gasta más el lavavajillas o fregar a mano?",
+        "respuesta": "A carga completa y usando el programa Eco, el lavavajillas ahorra tanto agua como electricidad frente a fregar a mano con agua caliente procedente de un termo eléctrico."
+      },
+      {
+        "pregunta": "¿Por qué el programa Eco dura 3 horas pero gasta menos?",
+        "respuesta": "Porque calienta el agua a menor temperatura y aprovecha el remojo prolongado y la enzima del detergente, reduciendo el tiempo que la resistencia eléctrica está encendida."
+      }
+    ]
+  },
+  {
+    "slug": "cuanto-gasta-secadora",
+    "nombre": "Secadora de ropa",
+    "titulo_seo": "¿Cuánto gasta una secadora de ropa hoy? Bomba de calor vs Condensación",
+    "meta_desc": "Calcula cuánto cuesta poner la secadora hoy en España con la tarifa PVPC. Compara secadora de bomba de calor frente a condensación o evacuación.",
+    "h1": "¿Cuánto gasta una secadora hoy?",
+    "subtitulo": "Descubre la gran diferencia en euros entre una secadora de bomba de calor y una de resistencia (condensación o evacuación) con el precio de la luz de hoy.",
+    "watts_defecto": 1000,
+    "horas_defecto": 2,
+    "modos": [
+      { "label": "Bomba de calor A++ / A+++ (~800 W medios)", "watts": 800 },
+      { "label": "Bomba de calor estándar (~1.000 W medios)", "watts": 1000 },
+      { "label": "Secadora de condensación (~2.000 W)", "watts": 2000 },
+      { "label": "Secadora de evacuación antigua (~2.400 W)", "watts": 2400 }
+    ],
+    "consejo": "Centrifugar la ropa en la lavadora a 1.200–1.400 rpm extrae mucha más humedad con un gasto mínimo y recorta el tiempo de secadora hasta un 25%. Limpia el filtro de pelusas tras cada uso para no disparar el consumo.",
+    "faqs": [
+      {
+        "pregunta": "¿Cuánta electricidad ahorra una secadora de bomba de calor?",
+        "respuesta": "Una secadora con bomba de calor consume entre 1,5 y 2 kWh por ciclo completo, mientras que una de condensación o evacuación por resistencia suele gastar entre 3,5 y 4,5 kWh: más del doble."
+      },
+      {
+        "pregunta": "¿Cuál es el mejor momento para poner la secadora?",
+        "respuesta": "Al ser uno de los electrodomésticos que más kWh consume por ciclo, conviene programarla en las horas solares baratas del mediodía o durante los fines de semana."
+      }
+    ]
+  },
+  {
+    "slug": "cuanto-gasta-vitroceramica-induccion",
+    "nombre": "Vitrocerámica e inducción",
+    "titulo_seo": "¿Cuánto gasta una vitrocerámica o placa de inducción hoy? (PVPC)",
+    "meta_desc": "Calcula cuánto cuesta cocinar hoy con placa de inducción o vitrocerámica tradicional según el precio real de la luz por horas en España.",
+    "h1": "¿Cuánto gasta cocinar con vitrocerámica o inducción?",
+    "subtitulo": "Compara el gasto diario y mensual de una placa de inducción frente a una vitrocerámica convencional conectado al PVPC de hoy.",
+    "watts_defecto": 1400,
+    "horas_defecto": 1,
+    "modos": [
+      { "label": "Inducción fuego medio (~1.100 W)", "watts": 1100 },
+      { "label": "Vitrocerámica fuego medio (~1.400 W)", "watts": 1400 },
+      { "label": "Dos fuegos simultáneos (~2.200 W)", "watts": 2200 },
+      { "label": "Modo Booster / ebullición rápida (~3.000 W)", "watts": 3000 }
+    ],
+    "consejo": "Tapar las ollas y sartenes reduce el tiempo de cocción y el consumo eléctrico hasta un 30%. En vitrocerámica convencional, apaga el fuego 5 minutos antes para terminar la cocción con el calor residual del cristal.",
+    "faqs": [
+      {
+        "pregunta": "¿Cuánto menos gasta la inducción respecto a la vitrocerámica?",
+        "respuesta": "La placa de inducción calienta directamente la base del recipiente mediante campo magnético, lo que reduce el consumo eléctrico entre un 25% y un 40% frente a una vitrocerámica radiante para cocinar el mismo plato."
+      },
+      {
+        "pregunta": "¿Qué potencia conviene contratar en casa si tengo inducción?",
+        "respuesta": "Aunque una placa de 3 o 4 fuegos suma 7.000 W teóricos al máximo, rara vez se usan todos a la vez; la mayoría de hogares funciona sin saltos con 3,45 kW o 4,6 kW contratados."
+      }
+    ]
+  },
+  {
+    "slug": "cuanto-gasta-nevera-frigorifico",
+    "nombre": "Nevera / Frigorífico (24h)",
+    "titulo_seo": "¿Cuánto gasta una nevera o frigorífico al día y al mes hoy? (PVPC)",
+    "meta_desc": "Calcula cuánto consume tu frigorífico o congelador encendido las 24 horas hoy en España según su clase energética y el precio medio de la luz.",
+    "h1": "¿Cuánto gasta una nevera encendida 24 horas?",
+    "subtitulo": "Calcula el consumo real continuo de tu frigorífico (teniendo en cuenta los ciclos del compresor, no solo el pico máximo) con el precio PVPC de hoy.",
+    "watts_defecto": 40,
+    "horas_defecto": 24,
+    "modos": [
+      { "label": "Frigorífico eficiente A/B/C (~25 W medios 24h)", "watts": 25 },
+      { "label": "Frigorífico combi estándar D/E (~40 W medios 24h)", "watts": 40 },
+      { "label": "Frigorífico antiguo >10 años (~65 W medios 24h)", "watts": 65 },
+      { "label": "Frigorífico americano grande (~85 W medios 24h)", "watts": 85 }
+    ],
+    "consejo": "Mantén la nevera a 4–5 °C y el congelador a -18 °C (cada grado de más frío añade un 5% de gasto). Deja unos centímetros libres detrás para que ventile el condensador y evita meter comida caliente.",
+    "faqs": [
+      {
+        "pregunta": "¿Por qué aparece una potencia media de 40 W si mi nevera marca 150 W?",
+        "respuesta": "Porque el compresor no funciona de forma ininterrumpida las 24 horas: se enciende solo a intervalos para mantener el frío. Un combi moderno suele consumir entre 0,7 y 1,2 kWh al día en total (equivalente a 30–50 W de media continua)."
+      },
+      {
+        "pregunta": "¿Cuánto supone el frigorífico en la factura anual de luz?",
+        "respuesta": "Al estar encendido los 365 días del año, suele representar entre el 15% y el 25% del consumo eléctrico total de un hogar medio."
+      }
+    ]
+  },
+  {
+    "slug": "cuanto-gasta-cargar-coche-electrico",
+    "nombre": "Coche eléctrico (carga en casa)",
+    "titulo_seo": "¿Cuánto cuesta cargar un coche eléctrico en casa hoy? Precio PVPC",
+    "meta_desc": "Calcula cuánto cuesta cargar tu coche eléctrico o híbrido enchufable en casa hoy con el precio real del kWh por horas (PVPC) en España.",
+    "h1": "¿Cuánto cuesta cargar un coche eléctrico en casa hoy?",
+    "subtitulo": "Calcula el coste real de recargar en enchufe Schuko o Wallbox (3,7 kW / 7,4 kW) y comprueba cuánto ahorras programando la carga en las horas más baratas.",
+    "watts_defecto": 3700,
+    "horas_defecto": 6,
+    "modos": [
+      { "label": "Enchufe doméstico Schuko 10A (~2.300 W)", "watts": 2300 },
+      { "label": "Wallbox doméstico 16A (~3.700 W)", "watts": 3700 },
+      { "label": "Wallbox rápido monofásico 32A (~7.400 W)", "watts": 7400 },
+      { "label": "Wallbox trifásico (~11.000 W)", "watts": 11000 }
+    ],
+    "consejo": "Con un coche eléctrico, aprovechar la discriminación horaria o las horas más baratas del PVPC (madrugada de 00:00 a 08:00 y fines de semana) puede reducir el coste a menos de 2 € por cada 100 km recorridos. Considera tener una potencia contratada distinta en valle (P2) y en punta (P1).",
+    "faqs": [
+      {
+        "pregunta": "¿Cuántos kWh necesita una carga diaria habitual?",
+        "respuesta": "Para recorrer 50 km diarios (consumo medio de 16 kWh/100 km) necesitas reponer unos 8–9 kWh contando pérdidas de carga, lo que lleva unas 2,5 horas en un Wallbox de 3,7 kW."
+      },
+      {
+        "pregunta": "¿Es obligatorio subir mucho la potencia contratada en casa?",
+        "respuesta": "No siempre. Con la tarifa 2.0TD puedes contratar una potencia baja durante el día (P1) y una más alta solo en horario valle nocturno y fines de semana (P2), donde el término fijo es mucho más barato."
+      }
+    ]
+  },
+  {
+    "slug": "cuanto-gasta-ordenador-pc",
+    "nombre": "Ordenador / PC y Teletrabajo",
+    "titulo_seo": "¿Cuánto gasta un ordenador (PC gaming o portátil) hoy? Precio PVPC",
+    "meta_desc": "Calcula cuánto cuesta al día y al mes tener encendido tu portátil de teletrabajo, ordenador de sobremesa o PC gaming con el precio de la luz de hoy.",
+    "h1": "¿Cuánto gasta un ordenador encendido hoy?",
+    "subtitulo": "Mide el consumo eléctrico real de tu puesto de teletrabajo (portátil + monitor) o de un PC gaming con el precio del kWh de hoy en España.",
+    "watts_defecto": 120,
+    "horas_defecto": 8,
+    "modos": [
+      { "label": "Portátil + monitor externo (~65 W)", "watts": 65 },
+      { "label": "PC sobremesa oficina + monitor (~120 W)", "watts": 120 },
+      { "label": "PC Gaming medio jugando (~350 W)", "watts": 350 },
+      { "label": "PC Gaming gama alta a plena carga (~550 W)", "watts": 550 }
+    ],
+    "consejo": "Configura el apagado automático del monitor tras 5–10 minutos de inactividad y usa el modo suspensión al pausar el trabajo. Un portátil moderno con monitor externo consume menos de la cuarta parte que un ordenador de sobremesa potente.",
+    "faqs": [
+      {
+        "pregunta": "¿Un PC con fuente de 750 W consume 750 W todo el tiempo?",
+        "respuesta": "No. La cifra de la fuente es su capacidad máxima. Navegando o escribiendo código, un PC de sobremesa suele consumir entre 60 y 120 W; solo sube a 300–550 W durante sesiones exigentes de juegos 3D o renderizado."
+      },
+      {
+        "pregunta": "¿Cuánto cuesta teletrabajar 8 horas al día con portátil y monitor?",
+        "respuesta": "Un equipo de unos 65 W durante 8 horas consume apenas 0,52 kWh diarios, lo que suele equivaler a unos 1,50–3,00 € al mes en electricidad."
+      }
+    ]
   }
 ]

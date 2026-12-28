@@ -116,14 +116,12 @@
 <section class="panel">
   <h2>Otras calculadoras de consumo eléctrico</h2>
   <div class="appliance-grid">
-    {% for otro in electrodomesticos %}
-      {% if otro.slug != item.slug %}
-      <a href="/{{ otro.slug }}/" class="appliance-card">
+    {% for otro in relacionados %}
+    <a href="/{{ otro.slug }}/" class="appliance-card">
         <span class="appliance-power mono">{{ otro.watts_defecto }} W típicos</span>
         <h3>{{ otro.nombre }}</h3>
         <p>Calcular gasto hoy →</p>
-      </a>
-      {% endif %}
+    </a>
     {% endfor %}
   </div>
 </section>
